@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canvas Portfolio - Course Archive</title>
+    <link rel="stylesheet" href="../assets/canvas.css">
+</head>
+<body>
+    <nav class="canvas-global-nav" aria-label="Portfolio navigation" data-section="courses"></nav>
+    <nav class="course-nav" aria-label="Undergraduate course archive" data-base-path="../"></nav>
+
+    <div class="main-workspace">
+        <header class="canvas-header-bar">
+            <a href="../index.html" class="breadcrumb-course">NEUR_PORTFOLIO</a>
+            <span class="breadcrumb-separator" aria-hidden="true">&gt;</span>
+            <a href="../courses.html" class="breadcrumb-course">Courses</a>
+            <span class="breadcrumb-separator" aria-hidden="true">&gt;</span>
+            <span class="breadcrumb-current">Course Archive</span>
+        </header>
+
+        <div class="content-cols">
+            <main class="primary-content">
+                <h1 id="course-title">Loading course archive…</h1>
+                <p class="course-meta" id="course-meta"></p>
+                <label for="course-filter">Search course files</label>
+                <input type="search" id="course-filter" class="filter-box" placeholder="Type to filter this course’s files">
+                <div id="course-materials"></div>
+            </main>
+
+            <aside class="right-sidebar">
+                <div>
+                    <div class="sidebar-section-title">Course Archive</div>
+                    <a href="../courses.html" class="sidebar-btn">↩ Back to All Courses</a>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <script src="../assets/course-catalog.js"></script>
+    <script src="../assets/site-navigation.js"></script>
+    <script src="../assets/course-overview.js"></script>
+</body>
+</html>
