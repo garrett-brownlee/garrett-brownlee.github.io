@@ -28,16 +28,6 @@
         padding: 8px 4px;
     }
 
-    .course-nav {
-        width: 100%;
-        max-height: 230px;
-        flex-shrink: 0;
-        box-sizing: border-box;
-        border-right: 0;
-        border-bottom: 1px solid var(--border-color);
-        padding: 12px;
-    }
-
     .main-workspace {
         min-height: 0;
         overflow: visible;

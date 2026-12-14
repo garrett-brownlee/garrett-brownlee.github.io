@@ -73,19 +73,6 @@
         }
 
         /* 2. Course Inner Navigation (Second Column) */
-        .course-nav {
-            width: 240px;
-            max-height: 100vh;
-            box-sizing: border-box;
-            overflow-y: auto;
-            border-right: 1px solid var(--border-color);
-            padding: 24px 12px;
-            flex-shrink: 0;
-            display: flex;
-            flex-direction: column;
-            gap: 4px;
-        }
-
         .course-title-header {
             font-size: 0.85rem;
             font-weight: bold;
@@ -94,43 +81,6 @@
             padding-left: 8px;
             text-transform: uppercase;
             letter-spacing: 0.5px;
-        }
-
-        .course-nav-section {
-            margin-bottom: 12px;
-        }
-
-        .course-nav-heading {
-            margin: 8px 8px 4px;
-            color: #666;
-            font-size: 0.72rem;
-            line-height: 1.35;
-            text-transform: uppercase;
-            letter-spacing: 0.3px;
-        }
-
-        .course-nav-link {
-            display: block;
-            padding: 7px 8px;
-            color: #0077cc;
-            text-decoration: none;
-            font-size: 0.84rem;
-            line-height: 1.35;
-            border-left: 3px solid transparent;
-            border-radius: 0 4px 4px 0;
-        }
-
-        .course-nav-link:hover {
-            background-color: var(--bg-light);
-            text-decoration: underline;
-        }
-
-        .course-nav-link.active {
-            color: #222222;
-            font-weight: bold;
-            border-left-color: var(--canvas-primary);
-            background-color: transparent;
-            text-decoration: none;
         }
 
         /* 3. Main Content Container Layout */
@@ -249,8 +199,7 @@
 </head>
 <body>
 
-    <nav class="canvas-global-nav" aria-label="Portfolio navigation" data-section="syllabus"></nav>
-    <nav class="course-nav" aria-label="Undergraduate course archive" data-base-path=""></nav>
+    <nav class="canvas-global-nav" aria-label="Portfolio navigation" data-section="syllabus" data-base-path=""></nav>
 
     <!-- 3. Main Action/Workspace View -->
     <div class="main-workspace">
@@ -265,7 +214,7 @@
             <!-- Syllabus Specific Content Panel -->
             <main class="primary-content">
                 <h1>Course Syllabus & Career Roadmap</h1>
-                <p>Welcome to my interactive educational archive. Below is the operational schedule of my academic background and milestones targeted for my upcoming laboratory research roles.</p>
+                <p>This overview summarizes my neuroscience education, clinical research experience, and current goal of pursuing post-baccalaureate research experience before graduate study.</p>
                 
                 <table class="syllabus-table">
                     <thead>
@@ -277,19 +226,19 @@
                     </thead>
                     <tbody>
                         <tr>
-                            <td><strong>May 2026</strong></td>
-                            <td>🎓 Graduation: Baylor University</td>
-                            <td>B.S. in Neuroscience | Completed Course Archives</td>
+                            <td><strong>August 2022 – May 2026</strong></td>
+                            <td>🎓 Baylor University</td>
+                            <td>Bachelor of Science in Neuroscience</td>
                         </tr>
                         <tr>
-                            <td><strong>2025 - 2026</strong></td>
+                            <td><strong>June 2024 – April 2025</strong></td>
                             <td>🔬 Undergraduate Research Assistant</td>
-                            <td>1 Year Hands-on Lab Training (Neurobiology Focus)</td>
+                            <td>Baylor University’s Mind-Body Medicine Research Lab</td>
                         </tr>
                         <tr>
-                            <td><strong>Fall 2026</strong></td>
-                            <td>🚀 Entry-Level Research Positions</td>
-                            <td>Targeting full-time RA roles under Lab PIs</td>
+                            <td><strong>Post-graduation</strong></td>
+                            <td>🚀 Research career development</td>
+                            <td>Seeking a post-baccalaureate neuroscience research position in preparation for graduate study</td>
                         </tr>
                     </tbody>
                 </table>
@@ -298,14 +247,13 @@
             <aside class="right-sidebar">
                 <div>
                     <div class="sidebar-section-title">Syllabus Sidebar</div>
-                    <a href="courses.html" class="sidebar-btn">↩ Back to Course Modules</a>
+                    <a href="courses.html" class="sidebar-btn">↩ Browse Course Archive</a>
                 </div>
             </aside>
 
         </div>
     </div>
 
-<script src="assets/course-catalog.js"></script>
 <script src="assets/site-navigation.js"></script>
 </body>
 </html>

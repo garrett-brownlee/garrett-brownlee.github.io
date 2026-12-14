@@ -51,38 +51,10 @@
             background-color: rgba(255, 255, 255, 0.1);
         }
         .global-nav-icon { font-size: 1.4rem; }
-        .course-nav {
-            width: 240px; max-height: 100vh; box-sizing: border-box; overflow-y: auto;
-            border-right: 1px solid var(--border-color);
-            padding: 24px 12px;
-            flex-shrink: 0;
-            display: flex; flex-direction: column; gap: 4px;
-        }
         .course-title-header {
             font-size: 0.85rem; font-weight: bold; color: #555;
             margin-bottom: 15px; padding-left: 8px;
             text-transform: uppercase; letter-spacing: 0.5px;
-        }
-        .course-nav-section { margin-bottom: 12px; }
-        .course-nav-heading {
-            margin: 8px 8px 4px; color: #666; font-size: 0.72rem;
-            line-height: 1.35; text-transform: uppercase; letter-spacing: 0.3px;
-        }
-        .course-nav-link {
-            display: block; padding: 7px 8px;
-            color: #0077cc; text-decoration: none; font-size: 0.84rem; line-height: 1.35;
-            border-left: 3px solid transparent;
-            border-radius: 0 4px 4px 0;
-        }
-        .course-nav-link:hover {
-            background-color: var(--bg-light);
-            text-decoration: underline;
-        }
-        .course-nav-link.active {
-            color: #222222; font-weight: bold;
-            border-left-color: var(--canvas-primary);
-            background-color: transparent;
-            text-decoration: none;
         }
         .main-workspace {
             flex-grow: 1;
@@ -158,8 +130,7 @@
 </head>
 <body>
 
-    <nav class="canvas-global-nav" aria-label="Portfolio navigation" data-section="experience"></nav>
-    <nav class="course-nav" aria-label="Undergraduate course archive" data-base-path=""></nav>
+    <nav class="canvas-global-nav" aria-label="Portfolio navigation" data-section="experience" data-base-path=""></nav>
 
     <div class="main-workspace">
         <div class="canvas-header-bar">
@@ -173,39 +144,80 @@
                 <h1>Research Experience</h1>
 
                 <div class="skill-block">
-                    <div class="skill-block-title">Undergraduate Research Assistant — Neurobiology Lab</div>
+                    <div class="skill-block-title">Undergraduate Research Assistant — Baylor Mind-Body Medicine Research Lab</div>
                     <div>
-                        <span class="skill-tag">1 Year</span>
-                        <span class="skill-tag">Wet Lab</span>
-                        <span class="skill-tag">Data Collection</span>
+                        <span class="skill-tag">June 2024 – April 2025</span>
+                        <span class="skill-tag">Clinical Research</span>
+                        <span class="skill-tag">Behavioral Data Collection</span>
                     </div>
                     <div class="skill-block-desc">
-                        Assisted with ongoing neurobiology research, contributing to experimental setup, data collection, and lab maintenance. Trained in standard operating procedures and safety protocols for handling biological samples.
+                        Supported a clinical study evaluating mobile-based hypnotic interventions to reduce hot-flash severity and frequency in postmenopausal women. Recruited and screened participants, supported multi-phase data collection and study operations, and followed IRB-approved protocols.
                     </div>
                 </div>
 
                 <div class="skill-block">
-                    <div class="skill-block-title">Bench & Technical Skills</div>
+                    <div class="skill-block-title">Research Contributions</div>
                     <div>
-                        <span class="skill-tag">Pipetting</span>
-                        <span class="skill-tag">Cell Culture</span>
-                        <span class="skill-tag">Western Blot</span>
-                        <span class="skill-tag">Microscopy</span>
+                        <span class="skill-tag">Participant Recruitment & Screening</span>
+                        <span class="skill-tag">Protocol Adherence</span>
+                        <span class="skill-tag">Research Coordination</span>
+                        <span class="skill-tag">Recruitment Materials</span>
+                        <span class="skill-tag">Lab Website Updates</span>
+                        <span class="skill-tag">Literature Reviews</span>
+                        <span class="skill-tag">Meta-analysis</span>
                     </div>
                     <div class="skill-block-desc">
-                        Replace this list and description with the specific techniques you actually performed — the more specific ("performed 40+ Western blots") the stronger this reads to a PI.
+                        Collaborated with faculty and graduate researchers in an evidence-driven environment. Designed recruitment materials, updated the lab website, and contributed to a meta-analysis presented at the APA Annual Convention in 2025.
                     </div>
                 </div>
 
                 <div class="skill-block">
-                    <div class="skill-block-title">Software & Data Analysis</div>
+                    <div class="skill-block-title">Research Software & Methods</div>
                     <div>
-                        <span class="skill-tag">Excel</span>
-                        <span class="skill-tag">GraphPad Prism</span>
-                        <span class="skill-tag">R / Python</span>
+                        <span class="skill-tag">RStudio</span>
+                        <span class="skill-tag">R</span>
+                        <span class="skill-tag">JMP</span>
+                        <span class="skill-tag">ImageJ</span>
+                        <span class="skill-tag">MotiConnect</span>
+                        <span class="skill-tag">Quantitative Analysis</span>
+                        <span class="skill-tag">Behavioral Data Collection</span>
+                        <span class="skill-tag">Office 365</span>
+                    </div>
+                </div>
+
+                <div class="skill-block">
+                    <div class="skill-block-title">Bench & Animal Research Skills</div>
+                    <div>
+                        <span class="skill-tag">Animal Model Research</span>
+                        <span class="skill-tag">Laboratory Animal Husbandry</span>
+                        <span class="skill-tag">Polymerase Chain Reaction (PCR)</span>
+                        <span class="skill-tag">Western Blotting</span>
+                        <span class="skill-tag">Gel Electrophoresis</span>
+                        <span class="skill-tag">Spot Assays</span>
+                    </div>
+                </div>
+
+                <div class="skill-block">
+                    <div class="skill-block-title">Additional Baylor University Roles</div>
+                    <div>
+                        <span class="skill-tag">Marina Boathouse Attendant · August–December 2023</span>
+                        <span class="skill-tag">Intramural Referee · September–December 2022</span>
+                        <span class="skill-tag">Data Processing</span>
                     </div>
                     <div class="skill-block-desc">
-                        List whichever of these you've actually used, even briefly for a class project — PIs weigh software fluency heavily since it shortens onboarding time.
+                        Boathouse responsibilities included patron safety, equipment use, liability and release procedures, and instructional support. As an intramural referee, officiated flag football and enforced game policies.
+                    </div>
+                </div>
+
+                <div class="skill-block">
+                    <div class="skill-block-title">Community Leadership — Leukemia & Lymphoma Society</div>
+                    <div>
+                        <span class="skill-tag">Team Lead · November 2020 – April 2021</span>
+                        <span class="skill-tag">Fundraising</span>
+                        <span class="skill-tag">Team Management</span>
+                    </div>
+                    <div class="skill-block-desc">
+                        Led a 28-person fundraising team that raised $32,000 in seven weeks. Coordinated team meetings, delegated responsibilities, tracked progress, and led outreach. Received the Citizenship/Mission Scholarship for a school awareness project.
                     </div>
                 </div>
             </main>
@@ -213,13 +225,12 @@
             <aside class="right-sidebar">
                 <div>
                     <div class="sidebar-section-title">Quick Links</div>
-                    <a href="courses.html" class="sidebar-btn">↩ Back to Course Modules</a>
+                    <a href="courses.html" class="sidebar-btn">↩ Browse Course Archive</a>
                 </div>
             </aside>
         </div>
     </div>
 
-<script src="assets/course-catalog.js"></script>
 <script src="assets/site-navigation.js"></script>
 </body>
 </html>
