@@ -12,6 +12,7 @@
         { id: 'courses', label: 'Courses', icon: '📖', path: 'courses.html' },
         { id: 'syllabus', label: 'Syllabus', icon: '📋', path: 'syllabus.html' },
         { id: 'experience', label: 'Experience', icon: '🔬', path: 'experience.html' },
+        { id: 'resume', label: 'Résumé', icon: '📄', path: 'resume.html' },
         { id: 'education', label: 'Education', icon: '🎓', path: 'education.html' },
         { id: 'projects', label: 'Projects', icon: '🎥', path: 'projects.html' }
     ];
