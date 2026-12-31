@@ -103,25 +103,21 @@
 
     var courseCatalog = document.getElementById('course-catalog');
     if (courseCatalog) {
-        var terms = [];
-        catalog.forEach(function (item) {
-            if (terms.indexOf(item.term) === -1) {
-                terms.push(item.term);
-            }
-        });
+        var courseHistory = window.COURSE_HISTORY;
+        if (!courseHistory) {
+            throw new Error('Course history did not load before the course overview.');
+        }
 
-        terms.forEach(function (term) {
+        courseHistory.forEach(function (termGroup) {
             var card = document.createElement('section');
             card.className = 'canvas-module-card';
 
             var heading = document.createElement('h2');
             heading.className = 'module-header';
-            heading.textContent = term;
+            heading.textContent = termGroup.term;
             card.appendChild(heading);
 
-            catalog.filter(function (item) {
-                return item.term === term;
-            }).forEach(function (item) {
+            termGroup.courses.forEach(function (course) {
                 var row = document.createElement('div');
                 row.className = 'module-item';
 
@@ -129,17 +125,32 @@
                 left.className = 'item-left';
 
                 var icon = document.createElement('span');
-                icon.textContent = '📘';
+                icon.textContent = course.archiveId ? '📘' : '📄';
+                icon.setAttribute('aria-hidden', 'true');
 
-                var link = document.createElement('a');
-                link.className = 'item-title-link';
-                link.href = item.homePage || ('education/course.html?course=' + encodeURIComponent(item.id));
-                link.textContent = item.code;
+                var archivedCourse = course.archiveId && catalog.find(function (item) {
+                    return item.id === course.archiveId && item.files.length > 0;
+                });
+                var courseLabel;
+                if (archivedCourse) {
+                    courseLabel = document.createElement('a');
+                    courseLabel.className = 'item-title-link';
+                    courseLabel.href = archivedCourse.homePage || ('education/course.html?course=' + encodeURIComponent(archivedCourse.id));
+                    courseLabel.textContent = course.code + ' — ' + course.name;
+                    courseLabel.setAttribute('aria-label', course.code + ', ' + course.name + ', course archive available');
+                } else {
+                    courseLabel = document.createElement('span');
+                    courseLabel.className = 'course-unavailable';
+                    courseLabel.textContent = course.code + ' — ' + course.name;
+                }
 
                 left.appendChild(icon);
-                left.appendChild(link);
+                left.appendChild(courseLabel);
                 row.appendChild(left);
-                row.appendChild(document.createTextNode('Course home'));
+                var status = document.createElement('span');
+                status.className = archivedCourse ? 'course-status course-status-available' : 'course-status';
+                status.textContent = archivedCourse ? 'Archive available' : 'Materials not yet added';
+                row.appendChild(status);
                 card.appendChild(row);
             });
 
