@@ -139,6 +139,18 @@
             width: 100%; height: 100%;
             border: none;
         }
+        .video-local-fallback {
+            position: absolute;
+            inset: 0;
+            display: grid;
+            place-content: center;
+            padding: 24px;
+            box-sizing: border-box;
+            margin: 0;
+            color: #fffdf7;
+            text-align: center;
+            background: linear-gradient(135deg, #154734, #10392c);
+        }
     </style>
     <link rel="stylesheet" href="assets/navigation-responsive.css">
     <link rel="stylesheet" href="assets/portfolio-theme.css">
@@ -271,5 +283,15 @@
 
 <script src="assets/course-catalog.js"></script>
 <script src="assets/site-navigation.js"></script>
+<script>
+    if (window.location.protocol === 'file:') {
+        document.querySelectorAll('.video-wrapper iframe').forEach(function (iframe) {
+            var fallback = document.createElement('p');
+            fallback.className = 'video-local-fallback';
+            fallback.textContent = 'Inline playback is unavailable in this local file preview because YouTube requires an HTTPS page referrer. Use the Watch on YouTube link below, or open the published site to play the video here.';
+            iframe.replaceWith(fallback);
+        });
+    }
+</script>
 </body>
 </html>
